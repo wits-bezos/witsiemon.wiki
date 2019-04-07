@@ -13,8 +13,8 @@ This will be done by using a fun monster catching game in a relatable-real life 
 
 [Game Bible](https://github.com/wits-bezos/witsiemon.wiki.git)
 
-Supported Platforms
+[Supported Platforms](https://github.com/wits-bezos/witsiemon.wiki.git)
 
-Compiling
+[Compiling](https://github.com/wits-bezos/witsiemon.wiki.git)
 
 [More Information](https://github.com/wits-bezos/witsiemon.wiki.git)
