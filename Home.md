@@ -11,10 +11,10 @@ This will be done by using a fun monster catching game in a relatable-real life 
 
 **About the Game**
 
-Game Bible
+[Game Bible](https://github.com/wits-bezos/witsiemon.wiki.git)
 
 Supported Platforms
 
 Compiling
 
-More Information
+[More Information](https://github.com/wits-bezos/witsiemon.wiki.git)
