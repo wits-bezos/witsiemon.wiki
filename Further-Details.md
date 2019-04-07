@@ -1,0 +1,2 @@
+Should you like to find out how exactly the systems in the game work or follow it's development history from the beginning please click [this](https://github.com/Tuxemon/Tuxemon) link.
+We are not affiliated with the creators of Tuxemon in any way
