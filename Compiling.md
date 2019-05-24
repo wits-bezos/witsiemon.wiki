@@ -1,1 +1,0 @@
-Due to an update in the Android SDK we cannot compile an apk from the Tuxemon files yet. We are working on this issue
