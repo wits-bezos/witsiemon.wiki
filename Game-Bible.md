@@ -4,7 +4,7 @@ The game bible is an up to date record of the product owner and the development 
 
 **The Game Play**
 
-Tuxemon will be used as the baseline code for the initial game play. There exists a single user controlled character (who will be referred to as the "player" throughout the document) in each game play who's objective is to maximize points by catching special creatures.
+Pokemon will be used as the baseline code for the initial game play. There exists a single user controlled character (who will be referred to as the "player" throughout the document) in each game play who's objective is to maximize points by catching special creatures.
 Each creature has a unique reward that could either give a negative or positive outcome to the player's points score.
 Creatures are located in specific venues (libraries, sporting facilities etc.) and events (lectures, labs etc.). The player must hunt these creatures down.
 
@@ -30,8 +30,8 @@ Creatures are located in specific venues (libraries, sporting facilities etc.) a
 
 Encourage students to attend specific locations and events that better their student well-being/life
 Tuxemon Game Play
-Witsiemon will copy the game play that exists on the open source game, Tuxemon.
-This means that there will be a single main character, being the player, that travels around the game and collects Tuxemons/Creatures.
+Witsiemon will copy the game play that exists on Pokemon.
+This means that there will be a single main character, being the player, that travels around the game and collects Pokemons/Creatures.
 
 **Maps**
 
@@ -59,7 +59,7 @@ The points will saved on the players account, therefore the player does not have
 
 **Battle**
 
-This event triggers a separate screen the enables a fighting scenario between the creatures and the players tuxemon.
+This event triggers a separate screen the enables a fighting scenario between the creatures and the players Pokemons.
 The objective is to defeat the creature by lowering its health score. Battle events get triggered in random areas throughout the map.
 
 **Github**
