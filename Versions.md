@@ -1,1 +1,1 @@
-We will only be creating a working version of our Witsiemon game for Android. We are not currently pursuing an iOS version
+We will only be creating a working version of our Witsiemon game for Windows PC. We are not currently pursuing an iOS version
