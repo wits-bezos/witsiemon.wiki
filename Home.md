@@ -11,6 +11,4 @@ This is achieved by using a fun monster catching game in a relatable-real life e
 
 [Supported Platforms](https://github.com/wits-bezos/witsiemon.wiki.git)
 
-[Compiling](https://github.com/wits-bezos/witsiemon.wiki.git)
-
 [More Information](https://github.com/wits-bezos/witsiemon.wiki.git)
