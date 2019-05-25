@@ -13,3 +13,9 @@ The system has 3 components. The Windows component passes information to the Gam
 
 #### Logical view:
 
+
+#### Physical view:
+The Deployment diagram below consists of two devices the Windows PC, which houses the Game Screen, and the Windows UI, which houses both the Game and the games library, libGdx.
+ 
+![Deployment Diagram](https://user-images.githubusercontent.com/49201643/58363216-1fceed00-7ea1-11e9-9474-aa41e0d86367.png)
+
