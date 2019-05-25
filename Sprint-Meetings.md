@@ -79,7 +79,7 @@ The database, GUI and events system tasks will be adopted from second sprint and
 
 #### Daily Scrum Meetings
 
-Please feel free to have a look at our whatsApp conversations on the text file whatsapp2.txt
+Please feel free to have a look at our whatsApp conversations on the text file whatsapp3.txt
 
 ![IMG-20190506-WA0000](https://user-images.githubusercontent.com/49201643/58370257-b97bb600-7f04-11e9-9d02-0658c9dfbd8b.jpg)
 
@@ -93,5 +93,14 @@ Updated Taiga Product Backlog list
 
 ![proof 11](https://user-images.githubusercontent.com/49201643/58370324-55a5bd00-7f05-11e9-8d83-ab028beb35d3.png)
 
+
+## Sprint 4
+
+#### Sprint Planing Meeting: 08/04/2019
+
 The team decided to re-write the entire code, with the help of various YouTube tutorials, since Tuxemon contains to  many missing files and extremely outdated code.
 The database, GUI and events system will be pushed to next sprint, after the completion of the Witsiemon game-play
+
+#### Daily Scrum Meetings
+
+Please feel free to have a look at our whatsApp conversations on the text file whatsapp3.txt
