@@ -89,14 +89,16 @@ Please feel free to have a look at our whatsApp conversations on the text file w
 Updated Taiga Product Backlog list
 
 
-#### Sprint Review Meeting 06/04/2019
+#### Sprint Review Meeting 
 
-![proof 11](https://user-images.githubusercontent.com/49201643/58370324-55a5bd00-7f05-11e9-8d83-ab028beb35d3.png)
+We managed to complete the GUI. However the events trigger on Tuxemon was not available, as well as the battle system. It was suggested we drop Tuxemon and write the code from scratch using YouTube Tutorials.
 
 
 ## Sprint 4
 
-#### Sprint Planing Meeting: 08/04/2019
+#### Sprint Planing Meeting: 06/04/2019
+
+![proof 11](https://user-images.githubusercontent.com/49201643/58370324-55a5bd00-7f05-11e9-8d83-ab028beb35d3.png)
 
 The team decided to re-write the entire code, with the help of various YouTube tutorials, since Tuxemon contains to  many missing files and extremely outdated code.
 The database, GUI and events system will be pushed to next sprint, after the completion of the Witsiemon game-play
@@ -104,3 +106,13 @@ The database, GUI and events system will be pushed to next sprint, after the com
 #### Daily Scrum Meetings
 
 Please feel free to have a look at our whatsApp conversations on the text file whatsapp3.txt
+
+![IMG-20190522-WA0001](https://user-images.githubusercontent.com/49201643/58370371-014f0d00-7f06-11e9-873d-5a5b5d411078.jpg)
+
+#### Product Backlog Meeting 20/04/2019
+
+Updated Taiga Product Backlog list
+
+![proof 12](https://user-images.githubusercontent.com/49201643/58370408-8508f980-7f06-11e9-9640-ebefd92b90cd.png)
+
+#### Sprint Review Meeting
