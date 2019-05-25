@@ -26,7 +26,7 @@ This box would be placed on-screen and would be visible at all times during the 
 
 Thus the map will be left for the second sprint.
 
-### Sprint Review Meeting 08/03/2019
+#### Sprint Review Meeting 08/03/2019
 
 ![proof 5](https://user-images.githubusercontent.com/49201643/58369786-baf6af80-7eff-11e9-857e-7404e06e3396.png)
 
@@ -51,21 +51,25 @@ By the end of this sprint, there should be a small box on the screen, of the gam
 
 #### Daily Scrum Meetings
 
-Please feel free to have a look at our whatsApp conversations on the text file whatsapp1.txt
+Please feel free to have a look at our whatsApp conversations on the text file whatsapp2.txt
 
 ![IMG-20190328-WA0000](https://user-images.githubusercontent.com/49201643/58370187-da8fd700-7f03-11e9-8b00-1c846639ad03.jpg)
 
 #### Product Backlog Meeting 11/03/2019
 Updated Taiga Product Backlog list
 
-### Sprint Review Meeting 
+#### Sprint Review Meeting 
 
-![proof 10](https://user-images.githubusercontent.com/49201643/58370101-e038ed00-7f02-11e9-979f-0677fa6d9972.png)
+The initial route taken to code the game was a complete failure due to the outdated nature of Tuxemon, the Scrum Team decided to go with a different approach.
+This will be discussed in more detail during the Sprint Planning Meeting.
 
 
-## Sprint 2
+
+## Sprint 3
 
 #### Sprint Planing Meeting: 08/04/2019
+
+![proof 10](https://user-images.githubusercontent.com/49201643/58370101-e038ed00-7f02-11e9-979f-0677fa6d9972.png)
 
 We met with our Product Owner, Steve, on the 08/04/2019, for our third Sprint Planing Meeting. We revised our product backlog.
 
@@ -73,7 +77,21 @@ Since some parts of the Tuxemon game refuse to work, the development team will b
 
 The database, GUI and events system tasks will be adopted from second sprint and completed within the third sprint. By the end of this sprint, there should be a small box on the screen, of the game, displaying data stored on the database. Events should occur, at random times, during game play. And the map should look similar to the wits main campus map.
 
+#### Daily Scrum Meetings
+
+Please feel free to have a look at our whatsApp conversations on the text file whatsapp2.txt
+
+![IMG-20190506-WA0000](https://user-images.githubusercontent.com/49201643/58370257-b97bb600-7f04-11e9-9d02-0658c9dfbd8b.jpg)
+
+
 #### Product Backlog Meeting 20/04/2019
+
+Updated Taiga Product Backlog list
+
+
+#### Sprint Review Meeting 06/04/2019
+
+![proof 11](https://user-images.githubusercontent.com/49201643/58370324-55a5bd00-7f05-11e9-8d83-ab028beb35d3.png)
 
 The team decided to re-write the entire code, with the help of various YouTube tutorials, since Tuxemon contains to  many missing files and extremely outdated code.
 The database, GUI and events system will be pushed to next sprint, after the completion of the Witsiemon game-play
