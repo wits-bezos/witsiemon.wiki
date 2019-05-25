@@ -19,3 +19,8 @@ The Deployment diagram below consists of two devices the Windows PC, which house
  
 ![Deployment Diagram](https://user-images.githubusercontent.com/49201643/58363216-1fceed00-7ea1-11e9-9474-aa41e0d86367.png)
 
+#### Scenarios:
+
+Below is a use case Diagram from the game players perspective. Included are the new features which were added for each release.
+
+![Use Case Diagram](https://user-images.githubusercontent.com/49201643/58370917-6b6ab080-7f0c-11e9-9b6a-12661474870e.png)
