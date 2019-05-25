@@ -16,13 +16,20 @@ Please feel free to have a look at our whatsApp conversations on the text file w
 
 ![IMG-20190225-WA0003](https://user-images.githubusercontent.com/49201643/58363977-4abf3e00-7ead-11e9-9a94-00f40faaec2c.jpg)
 
-#### Product Backlog Meeting
+#### Product Backlog Meeting 27/02/2019
+
+![proof 3](https://user-images.githubusercontent.com/49201643/58369835-70c1fe00-7f00-11e9-9249-dbac62a05494.png)
 
 The product owner noted that he needed the Tuxemon game integrated into android first. Secondly he wanted to see a GPS program that displays the address, co-ordinates and near by places of the user holding the Android device.
 This box would be placed on-screen and would be visible at all times during the game.
 
 Thus the map will be left for the second sprint.
 
-UPDATE: Due to the Sprint Review Meeting, Held on 08/03/2019
+### Sprint Review Meeting 08/03/2019
+
+![proof 5](https://user-images.githubusercontent.com/49201643/58369786-baf6af80-7eff-11e9-857e-7404e06e3396.png)
 
 After numerous attempts to compile the apk file for Tuxemon, the team and product owner have agreed to focus on the GPS and on similar open source games to Tuxemon, such as OpMon. The details to this new adjustment will be clearly stated after the next Sprint Planing Meeting.
+
+
+## Sprint 2
