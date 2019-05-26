@@ -1,7 +1,9 @@
 # Witsiemon Architecture
 
 ### Description of high level sections:
+The below diagram is a high level description of our architecture. It involves the player's, who triggers the event, interaction with the game. 
 
+![high level](https://user-images.githubusercontent.com/49201643/58382357-70da0080-7fc9-11e9-8baf-5987a39b38bc.png)
 
 ### Description of viewpoints:
 
