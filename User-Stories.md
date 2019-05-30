@@ -10,7 +10,7 @@
 
 2. As a player I can play the navigate a map in the game.
       Acceptance Test:
-      Given I am a player, when a push the direction arrows, my avatar should move round
+      Given that I am a player, when a push the direction arrows, my avatar should move round
 
       Tasks:
       * Download Tuxemon source code
@@ -19,10 +19,44 @@
 
 3. As a player, I change my location on the game map by moving around in real life.
       Acceptance Test:
-      Given I'm a player, when I move around in real life, my avatar's location in the game is also updated
+      Given that I'm a player, when I move around in real life, my avatar's location in the game is also updated
 
       Tasks:
       * Setup Google Maps API
       * Get current location of player from device GPS sensor
       * Calculate the player's displacement in real life by looking at change in location.
       * Update avatar location accordingly
+
+### Sprint 2
+
+1. As a player, I can navigate a map that resembles Wits Campus.
+      Acceptance Test:
+      Given that I'm a player, I should be able to recognise some of the buildings in the game map.
+
+      Tasks:
+      * Visit iconic buildings on campus
+      * Design map that resembles Wits campus
+      * Import map into game
+
+### Sprint 3
+
+1. As a player, I can run the game on my PC.
+      Acceptance Test:
+      Given that I'm a player, When I click on the executable, it should run the game.
+
+      Tasks:
+      * Compile the game for Windows
+      * Export into .exe
+
+2. As a player I can log into the game to track my progress.
+      Acceptance Test:
+      Given that I'm a player, when I correctly enter my credentials I am logged into the game.
+
+      Tasks:
+      * Create Database to store user login credentials and points
+      * Write back end code (PHP) that interacts with the database
+      * Integrate back end code with game
+      * Design UI from logging in
+      * write front end code that gets login credentials from the UI and parses it into the appropriate fields and then checks it against data that is stored in the database
+
+_At this point we had completely restarted the project from scratch as we were running into countless errors with the Tuxemon source code, it would not compile and some the libraries used to write Tuxemon had been deprecated; Tuxemon as a project had been deprecated and they were very little resources that could be salvaged online to help us complete this project._
