@@ -13,7 +13,7 @@ The databases and networking aspect will be handled in the 4th sprint.
 
 #### Daily Scrum Meetings
 
-Please feel free to have a look at our whatsApp conversations on the text file whatsapp1.txt
+Please feel free to have a look at our whatsApp conversations on the text file whatsapp.txt
 
 ![IMG-20190225-WA0003](https://user-images.githubusercontent.com/49201643/58363977-4abf3e00-7ead-11e9-9a94-00f40faaec2c.jpg)
 
@@ -51,7 +51,7 @@ By the end of this sprint, there should be a small box on the screen, of the gam
 
 #### Daily Scrum Meetings
 
-Please feel free to have a look at our whatsApp conversations on the text file whatsapp2.txt
+Please feel free to have a look at our whatsApp conversations on the text file whatsapp.txt
 
 ![IMG-20190328-WA0000](https://user-images.githubusercontent.com/49201643/58370187-da8fd700-7f03-11e9-8b00-1c846639ad03.jpg)
 
@@ -79,7 +79,7 @@ The database, GUI and events system tasks will be adopted from second sprint and
 
 #### Daily Scrum Meetings
 
-Please feel free to have a look at our whatsApp conversations on the text file whatsapp3.txt
+Please feel free to have a look at our whatsApp conversations on the text file whatsapp.txt
 
 ![IMG-20190506-WA0000](https://user-images.githubusercontent.com/49201643/58370257-b97bb600-7f04-11e9-9d02-0658c9dfbd8b.jpg)
 
@@ -105,7 +105,7 @@ The database, GUI and events system will be pushed to next sprint, after the com
 
 #### Daily Scrum Meetings
 
-Please feel free to have a look at our whatsApp conversations on the text file whatsapp3.txt
+Please feel free to have a look at our whatsApp conversations on the text file whatsapp.txt
 
 ![IMG-20190522-WA0001](https://user-images.githubusercontent.com/49201643/58370371-014f0d00-7f06-11e9-873d-5a5b5d411078.jpg)
 
@@ -116,3 +116,7 @@ Updated Taiga Product Backlog list
 ![proof 12](https://user-images.githubusercontent.com/49201643/58370408-8508f980-7f06-11e9-9640-ebefd92b90cd.png)
 
 #### Sprint Review Meeting
+
+The Product Owner stated that he was "happy" with the current output of work. He noted that the project was indeed a very difficult task but was impressed with the way we want around problem and came up with a solution.
+
+![proof 13](https://user-images.githubusercontent.com/49201643/58609811-534ab680-82a9-11e9-9971-04f505d74c69.png)
