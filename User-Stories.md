@@ -5,7 +5,8 @@
       Given I am the player, when I click on the Tuxemon game app, Then the game screen should be triggered.
 
       Tasks:
-      ~ Compile the android apk
+      * [Download Tuxemon Game](https://www.tuxemon.org/)
+      * Compile the android apk
 
 2. As a player I can play the navigate a map in the game.
       Acceptance Test:
