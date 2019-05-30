@@ -1,6 +1,7 @@
 ### Sprint 1
 
 1. As a player when I download the Tuxemon game I can play it on my android mobile device.
+
       Acceptance Test:
       Given I am the player, when I click on the Tuxemon game app, Then the game screen should be triggered.
 
@@ -9,6 +10,7 @@
       * Compile the android apk
 
 2. As a player I can play the navigate a map in the game.
+
       Acceptance Test:
       Given that I am a player, when a push the direction arrows, my avatar should move round
 
@@ -18,6 +20,7 @@
       * Edit code and import custom map
 
 3. As a player, I change my location on the game map by moving around in real life.
+
       Acceptance Test:
       Given that I'm a player, when I move around in real life, my avatar's location in the game is also updated
 
@@ -30,6 +33,7 @@
 ### Sprint 2
 
 1. As a player, I can navigate a map that resembles Wits Campus.
+
       Acceptance Test:
       Given that I'm a player, I should be able to recognise some of the buildings in the game map.
 
@@ -41,6 +45,7 @@
 ### Sprint 3
 
 1. As a player, I can run the game on my PC.
+
       Acceptance Test:
       Given that I'm a player, When I click on the executable, it should run the game.
 
@@ -49,6 +54,7 @@
       * Export into .exe
 
 2. As a player I can log into the game to track my progress.
+
       Acceptance Test:
       Given that I'm a player, when I correctly enter my credentials I am logged into the game.
 
@@ -58,5 +64,6 @@
       * Integrate back end code with game
       * Design UI from logging in
       * write front end code that gets login credentials from the UI and parses it into the appropriate fields and then checks it against data that is stored in the database
+
 
 _At this point we had completely restarted the project from scratch as we were running into countless errors with the Tuxemon source code, it would not compile and some the libraries used to write Tuxemon had been deprecated; Tuxemon as a project had been deprecated and they were very little resources that could be salvaged online to help us complete this project._
