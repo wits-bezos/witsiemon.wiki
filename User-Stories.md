@@ -30,6 +30,8 @@
       * Calculate the player's displacement in real life by looking at change in location.
       * Update avatar location accordingly
 
+
+
 ### Sprint 2
 
 1. As a player, I can navigate a map that resembles Wits Campus.
@@ -41,6 +43,8 @@
       * Visit iconic buildings on campus
       * Design map that resembles Wits campus
       * Import map into game
+
+
 
 ### Sprint 3
 
