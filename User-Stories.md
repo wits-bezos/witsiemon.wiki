@@ -82,3 +82,29 @@ We had completely switched environments, we went from GitLab to GitHub and from 
       * Download and setup LibGDx into our project
       * Download a suitable Sprite to use as an avatar
       * Program the Actor and PlayerController classes that handle the avatar
+
+
+
+### Sprint 4
+
+1. As a player I can interact with NPCs and creatures in the game.
+      
+      Acceptance Test:
+      Given that I'm a player, when I navigate the map I should see NPCs and creatures in the game.
+
+      Tasks:
+      * Download appropriate Sprites for the NPC/creatures
+      * Make instances of the class Actor for each NPC/creature
+      * Code custom properties and animations for each NPC/Creature
+      * Assign each NPC a Tile on the map.
+
+2. As a player I can battle against other Pokemon.
+
+      Acceptance Test:
+      Given that I'm a player, when I push a button, the battle mode should be triggered and I should be able to deal and take damage from attacks.
+
+      Tasks:
+      * Program BattleScreen class
+      * Package all resources needed for battle scene into atlas
+      * Write methods for dealing and taking damage
+      * Write intent to switch from GameScreen to BattleScreen when battle mode is triggered, and intent to switch back to GameScreen from BattleScreen when battle is over.
