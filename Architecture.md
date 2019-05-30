@@ -27,6 +27,8 @@ The Deployment diagram below consists of two devices the Windows PC, which house
 #### Process view:
 The activity diagram below depicts the step by step process of all the features in the latest release.
 
+![activity Diagram](https://user-images.githubusercontent.com/49201643/58609143-d4ed1500-82a6-11e9-86fa-ab89bc89c1d7.png)
+
 
 #### Scenarios:
 
