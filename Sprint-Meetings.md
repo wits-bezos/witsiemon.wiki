@@ -13,7 +13,7 @@ The databases and networking aspect will be handled in the 4th sprint.
 
 #### Daily Scrum Meetings
 
-Please feel free to have a look at our whatsApp conversations on the text file whatsapp.txt
+Please feel free to have a look at our whatsApp conversations on the whatsapp folder
 
 ![IMG-20190225-WA0003](https://user-images.githubusercontent.com/49201643/58363977-4abf3e00-7ead-11e9-9a94-00f40faaec2c.jpg)
 
@@ -51,7 +51,7 @@ By the end of this sprint, there should be a small box on the screen, of the gam
 
 #### Daily Scrum Meetings
 
-Please feel free to have a look at our whatsApp conversations on the text file whatsapp.txt
+Please feel free to have a look at our whatsApp conversations on the whatsapp folder
 
 ![IMG-20190328-WA0000](https://user-images.githubusercontent.com/49201643/58370187-da8fd700-7f03-11e9-8b00-1c846639ad03.jpg)
 
@@ -79,7 +79,7 @@ The database, GUI and events system tasks will be adopted from second sprint and
 
 #### Daily Scrum Meetings
 
-Please feel free to have a look at our whatsApp conversations on the text file whatsapp.txt
+Please feel free to have a look at our whatsApp conversations on the whatsapp folder
 
 ![IMG-20190506-WA0000](https://user-images.githubusercontent.com/49201643/58370257-b97bb600-7f04-11e9-9d02-0658c9dfbd8b.jpg)
 
@@ -105,7 +105,7 @@ The database, GUI and events system will be pushed to next sprint, after the com
 
 #### Daily Scrum Meetings
 
-Please feel free to have a look at our whatsApp conversations on the text file whatsapp.txt
+Please feel free to have a look at our whatsApp conversations on the whatsapp folder
 
 ![IMG-20190522-WA0001](https://user-images.githubusercontent.com/49201643/58370371-014f0d00-7f06-11e9-873d-5a5b5d411078.jpg)
 
