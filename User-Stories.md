@@ -9,7 +9,7 @@
       * [Download Tuxemon Game](https://www.tuxemon.org/)
       * Compile the android apk
 
-2. As a player I can play the navigate a map in the game.
+2. As a player I can navigate a map in the game.
 
       Acceptance Test:
       Given that I am a player, when a push the direction arrows, my avatar should move round
@@ -70,4 +70,15 @@
       * write front end code that gets login credentials from the UI and parses it into the appropriate fields and then checks it against data that is stored in the database
 
 
-_At this point we had completely restarted the project from scratch as we were running into countless errors with the Tuxemon source code, it would not compile and some the libraries used to write Tuxemon had been deprecated; Tuxemon as a project had been deprecated and they were very little resources that could be salvaged online to help us complete this project._
+_At this point we had completely restarted the project from scratch as we were running into countless errors with the Tuxemon source code, it would not compile and some of the libraries used to write Tuxemon had been deprecated; Tuxemon as a project had been deprecated and they were very little resources that could be salvaged online to help us complete this project.
+We had completely switched environments, we went from GitLab to GitHub and from Python to Java, the version we currently have is a complete overhaul of what we previously had._
+
+3. As a player I can navigate my avatar on the map
+      
+      Acceptance Test:
+      Given that I'm a player, When I push the directional arrows my avatar should move around.
+
+      Tasks:
+      * Download and setup LibGDx into our project
+      * Download a suitable Sprite to use as an avatar
+      * Program the Actor and PlayerController classes that handle the avatar
